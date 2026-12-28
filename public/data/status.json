@@ -1,36 +1,36 @@
 {
-  "lastSuccessfulRun": "2026-12-27T09:07:56.837Z",
-  "lastRun": "2026-12-27T09:07:56.837Z",
+  "lastSuccessfulRun": "2026-12-28T10:19:54.346Z",
+  "lastRun": "2026-12-28T10:19:54.346Z",
   "sources": [
     {
       "sourceId": "burgerweeshuis",
       "sourceName": "Burgerweeshuis",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-27T08:52:49.733Z",
-      "lastSuccess": "2026-12-27T08:52:49.733Z",
+      "lastAttempt": "2026-12-28T09:52:17.612Z",
+      "lastSuccess": "2026-12-28T09:52:17.612Z",
       "firstSuccess": "2026-11-05T18:44:10.550Z",
-      "fetched": 37,
-      "notes": "37 detailpagina's"
+      "fetched": 36,
+      "notes": "36 detailpagina's"
     },
     {
       "sourceId": "deventer-info",
       "sourceName": "Deventer.info (VVV Deventer)",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-27T08:52:49.733Z",
-      "lastSuccess": "2026-12-27T08:52:49.733Z",
+      "lastAttempt": "2026-12-28T09:52:17.612Z",
+      "lastSuccess": "2026-12-28T09:52:17.612Z",
       "firstSuccess": "2026-11-05T19:17:00.904Z",
-      "fetched": 799,
-      "notes": "799 activiteit-dagen over 105 dagen; 456 met soort (7 detailpagina's opgehaald, 4 mislukt)"
+      "fetched": 788,
+      "notes": "788 activiteit-dagen over 105 dagen; 447 met soort (6 detailpagina's opgehaald, 4 mislukt)"
     },
     {
       "sourceId": "handmatig",
       "sourceName": "Alternatief verzameld",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-27T08:52:49.733Z",
-      "lastSuccess": "2026-12-27T08:52:49.733Z",
+      "lastAttempt": "2026-12-28T09:52:17.612Z",
+      "lastSuccess": "2026-12-28T09:52:17.612Z",
       "firstSuccess": "2026-11-05T18:32:57.356Z",
       "fetched": 0
     },
@@ -39,11 +39,11 @@
       "sourceName": "MIMIK",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-27T08:52:49.733Z",
-      "lastSuccess": "2026-12-27T08:52:49.733Z",
+      "lastAttempt": "2026-12-28T09:52:17.612Z",
+      "lastSuccess": "2026-12-28T09:52:17.612Z",
       "firstSuccess": "2026-11-05T18:44:10.550Z",
-      "fetched": 118,
-      "notes": "145 pagina's opgehaald, 3 uit de cache overgeslagen"
+      "fetched": 119,
+      "notes": "146 pagina's opgehaald, 3 uit de cache overgeslagen"
     },
     {
       "sourceId": "pathe",
@@ -57,29 +57,29 @@
       "sourceName": "Uit Deventer (uitdeventer.com)",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-27T08:52:49.733Z",
-      "lastSuccess": "2026-12-27T08:52:49.733Z",
+      "lastAttempt": "2026-12-28T09:52:17.612Z",
+      "lastSuccess": "2026-12-28T09:52:17.612Z",
       "firstSuccess": "2026-11-13T17:24:04.525Z",
-      "fetched": 154
+      "fetched": 147
     },
     {
       "sourceId": "vaste-plekken",
       "sourceName": "Vaste plekken",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-27T08:52:49.733Z",
-      "lastSuccess": "2026-12-27T08:52:49.733Z",
+      "lastAttempt": "2026-12-28T09:52:17.612Z",
+      "lastSuccess": "2026-12-28T09:52:17.612Z",
       "firstSuccess": "2026-11-05T18:32:57.356Z",
       "fetched": 9,
       "notes": "9 vaste plekken"
     }
   ],
   "totals": {
-    "active": 1052,
-    "added": 16,
+    "active": 1039,
+    "added": 10,
     "updated": 31,
     "cancelled": 0,
-    "expired": 26,
-    "merged": 88
+    "expired": 28,
+    "merged": 83
   }
 }
